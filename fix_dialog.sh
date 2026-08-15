@@ -1,0 +1,1 @@
+sed -i 's/val showProfileMenu by remember { mutableStateOf(false) }/val showProfileMenu by remember { mutableStateOf(false) }\n    var transactionToDelete by remember { mutableStateOf<com.example.data.db.entities.TransactionEntity?>(null) }/g' app/src/main/java/com/example/ui/screens/dashboard/DashboardScreen.kt

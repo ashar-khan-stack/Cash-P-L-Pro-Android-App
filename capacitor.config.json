@@ -1,0 +1,9 @@
+{
+  "appId": "com.aistudio.cashplpro.app",
+  "appName": "Cash P&L Pro",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

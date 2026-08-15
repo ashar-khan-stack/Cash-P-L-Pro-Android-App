@@ -1,0 +1,1 @@
+sed -i 's/abstract fun backupDao(): BackupDao/abstract fun backupDao(): BackupDao\n    abstract fun notificationDao(): com.example.data.db.dao.NotificationDao/g' app/src/main/java/com/example/data/db/AppDatabase.kt

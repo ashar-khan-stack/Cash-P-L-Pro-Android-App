@@ -1,0 +1,1 @@
+sed -i 's/    onNavigateToReports: () -> Unit,/    onNavigateToReports: () -> Unit,\n    onNavigateToNotifications: () -> Unit,\n    unreadNotificationCount: Int = 0,/g' app/src/main/java/com/example/ui/screens/dashboard/DashboardScreen.kt

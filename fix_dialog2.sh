@@ -1,0 +1,2 @@
+sed -i 's/var chartPeriod by remember { mutableStateOf("Month") }/var chartPeriod by remember { mutableStateOf("Month") }\n    var transactionToDelete by remember { mutableStateOf<com.example.data.db.entities.TransactionEntity?>(null) }/g' app/src/main/java/com/example/ui/screens/dashboard/DashboardScreen.kt
+sed -i 's/onDelete = { viewModel.deleteTransaction(tx.id) }/onDelete = { transactionToDelete = tx }/g' app/src/main/java/com/example/ui/screens/dashboard/DashboardScreen.kt

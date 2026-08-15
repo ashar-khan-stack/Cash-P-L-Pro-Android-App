@@ -1,0 +1,1 @@
+sed -i 's/onNavigateToReports = { navController.navigate(Routes.REPORTS) }/onNavigateToReports = { navController.navigate(Routes.REPORTS) },\n                            onNavigateToNotifications = { navController.navigate(Routes.NOTIFICATIONS) }/g' app/src/main/java/com/example/ui/CashPLApp.kt

@@ -1,0 +1,2 @@
+sed -i 's/DashboardScreen(/val unreadNotifs by notificationViewModel.unreadCount.collectAsState()\n                        DashboardScreen(/g' app/src/main/java/com/example/ui/CashPLApp.kt
+sed -i 's/onNavigateToNotifications = { navController.navigate(Routes.NOTIFICATIONS) }/onNavigateToNotifications = { navController.navigate(Routes.NOTIFICATIONS) },\n                            unreadNotificationCount = unreadNotifs/g' app/src/main/java/com/example/ui/CashPLApp.kt

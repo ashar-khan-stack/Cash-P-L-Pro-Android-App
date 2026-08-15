@@ -1,0 +1,6 @@
+{
+  "name": "Cash P&L Pro",
+  "description": "Daily cash income, expenses, profit and loss management application with Pakistani note denomination calculator, analytics, and automated Google Drive backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

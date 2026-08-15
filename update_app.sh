@@ -1,0 +1,3 @@
+sed -i 's/import com.example.ui.screens.income.IncomeEntryScreen/import com.example.ui.screens.income.IncomeEntryScreen\nimport com.example.ui.screens.notifications.NotificationScreen\nimport com.example.ui.viewmodel.NotificationViewModel/g' app/src/main/java/com/example/ui/CashPLApp.kt
+sed -i 's/    val NOTIFICATIONS = "notifications"/    const val NOTIFICATIONS = "notifications"/g' app/src/main/java/com/example/ui/CashPLApp.kt
+sed -i 's/authViewModel: AuthViewModel,/authViewModel: AuthViewModel,\n    notificationViewModel: NotificationViewModel,/g' app/src/main/java/com/example/ui/CashPLApp.kt

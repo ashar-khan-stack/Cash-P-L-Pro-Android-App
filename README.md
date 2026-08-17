@@ -22,9 +22,7 @@
 
 ---
 
-## Authorized Backup Gmail Account
-- **Default Authorized Gmail**: `muhammadannus0333@gmail.com`
-- **Verification Flow**: Google OAuth Authentication → 6-Digit Email OTP → Verification Completed → Connected Drive Folder `"Cash P&L Pro Backup"`.
+
 
 ---
 
